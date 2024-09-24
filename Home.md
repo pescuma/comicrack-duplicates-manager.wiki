@@ -36,7 +36,7 @@ So, the first thing you want to do is read the rules (see wiki) and edit your cu
 
 Wiki Index:
 
-  * [Overview](http://code.google.com/p/comicrack-duplicates-manager/wiki/Overview?ts=1297338327&updated=Overview): You need to read this first!!!!
+  * [Overview](https://github.com/pescuma/comicrack-duplicates-manager/wiki/Overview): You need to read this first!!!!
   * Rules are explained in detail in the Wiki: [Rules Syntax](http://code.google.com/p/comicrack-duplicates-manager/wiki/RulesFileSyntax).
   * Then you can go to the [Tips and Examples](http://code.google.com/p/comicrack-duplicates-manager/wiki/TipsAndTricks?ts=1297265175&updated=TipsAndTricks) page.
   * User defined variables are described in the [Configuration Options](http://code.google.com/p/comicrack-duplicates-manager/wiki/UserConfiguration?ts=1297328384&updated=UserConfiguration)  page.
