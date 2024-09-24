@@ -45,7 +45,7 @@ F.Y.I, the following rules would accomplish what our fellow forum user requires:
 
 ## Installation ##
 
-Download from the downloads section. The script is packed as a `.crplugin` file, so you can install it from Comicrack or double-click in explorer. In either case, the installation will create a new directory in the scripts directory.
+Download from [the downloads section](https://code.google.com/archive/p/comicrack-duplicates-manager/downloads). The script is packed as a `.crplugin` file, so you can install it from Comicrack or double-click in explorer. In either case, the installation will create a new directory in the scripts directory.
 
 
 ---
